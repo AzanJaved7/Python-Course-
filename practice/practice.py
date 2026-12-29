@@ -257,5 +257,3 @@ print("floor_division: ", floor_division, type(floor_division))
 print("remainder: ", remainder, type(remainder))
 print("exponentation: ", exponentation, type(exponentation))
 print("division: ", division, type(division))
-
-
