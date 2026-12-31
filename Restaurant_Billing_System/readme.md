@@ -60,7 +60,7 @@ git clone <https://github.com/AzanJaved7/Python-Course-.git>
 **2. Navigate to the project folder**
 
 ```bash
-cd restaurant-billing-system
+cd Restaurant_Blling_System
 ```
 
 **3. Run the Python file**
