@@ -63,12 +63,6 @@ git clone <https://github.com/AzanJaved7/Python-Course-.git>
 cd Restaurant_Blling_System
 ```
 
-**3. Run the Python file**
-
-```bash
-python main.py
-```
-
 ## 📚 What I Learned
 
 Through this project, I practised:
