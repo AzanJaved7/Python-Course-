@@ -35,7 +35,7 @@ git clone <https://github.com/AzanJaved7/Python-Course-.git>
 **2. Navigate to the project folder**
 
 ```bash
-cd Relectricity_bill_calculator
+cd electricity_bill_calculator
 ```
 
 Enter your electricity consumption in units to calculate your bill.
